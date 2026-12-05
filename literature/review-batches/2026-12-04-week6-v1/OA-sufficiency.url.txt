@@ -1,0 +1,1 @@
+https://api.openalex.org/works?search=%22retrieval+augmented+generation%22+AND+%28%22sufficient+context%22+OR+%22evidence+sufficiency%22+OR+abstention%29&filter=from_publication_date%3A2016-01-01%2Cto_publication_date%3A2026-11-21&per_page=100&select=id%2Cdoi%2Cdisplay_name%2Cabstract_inverted_index%2Cauthorships%2Cpublication_year%2Cprimary_location

@@ -1,0 +1,14 @@
+{
+  "query": "\"retrieval augmented generation\" AND (\"sufficient context\" OR \"evidence sufficiency\" OR abstention)",
+  "filters": "from_publication_date:2016-01-01,to_publication_date:2026-11-21",
+  "status": "complete",
+  "pages": 41,
+  "shards": [
+    {
+      "filter": "from_publication_date:2016-01-01,to_publication_date:2026-11-21",
+      "count": 4065,
+      "read": 4065
+    }
+  ],
+  "unique_source_ids": 4065
+}

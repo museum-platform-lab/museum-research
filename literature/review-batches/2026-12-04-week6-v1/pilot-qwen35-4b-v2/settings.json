@@ -1,0 +1,9 @@
+{
+  "model": "qwen3.5:4b",
+  "protocol": "951ebbcebd7a83ce35a3308727c410c9825c394a2562b6550b137b62d4b622d0",
+  "source": "e41ab9c4683f008c88420a5eb45ecb6b26f35c14eb98160ee7d706ea6d8dc43f",
+  "think": false,
+  "temperature": 0,
+  "num_ctx": 8192,
+  "num_predict": 450
+}

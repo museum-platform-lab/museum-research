@@ -1,0 +1,13 @@
+{
+  "state": "pilot_failed",
+  "completed": 24,
+  "matches_prior_ai": 21,
+  "prior_ai_is_human_reference": false,
+  "controls_included": 2,
+  "controls_total": 3,
+  "median_seconds": 35.96849999999995,
+  "successful_calls_seconds": 1043.7660000000024,
+  "estimated_days_15733_abstracts": 6.549680677083324,
+  "full_run_started": false,
+  "reason": "Rejects transferable evidence QA methods: ALCE, ARTEMIS, EVisRAG, FBV-KGQA."
+}

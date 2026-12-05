@@ -1,0 +1,15 @@
+{
+  "records": 27,
+  "random_records": 24,
+  "controls": 3,
+  "valid_source_metadata_and_labels": 27,
+  "verbatim_quotes": 27,
+  "agreed_labels": 23,
+  "recommended_changes": 4,
+  "definite_false_exclusion": 1,
+  "uncertain_to_advance": 3,
+  "correct_label_wrong_task_reason": 1,
+  "human_gold": false,
+  "blinded_audit": false,
+  "full_run_recommended": false
+}

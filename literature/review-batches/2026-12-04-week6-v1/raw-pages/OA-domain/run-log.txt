@@ -1,0 +1,19 @@
+{
+  "query": "(museum OR \"cultural heritage\") AND \"question answering\"",
+  "filters": "from_publication_date:2016-01-01,to_publication_date:2026-11-21",
+  "status": "complete",
+  "pages": 109,
+  "shards": [
+    {
+      "filter": "from_publication_date:2016-01-01,to_publication_date:2020-12-31",
+      "count": 2966,
+      "read": 2966
+    },
+    {
+      "filter": "from_publication_date:2021-01-01,to_publication_date:2026-11-21",
+      "count": 7861,
+      "read": 7861
+    }
+  ],
+  "unique_source_ids": 10827
+}

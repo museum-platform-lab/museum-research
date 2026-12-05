@@ -1,0 +1,7 @@
+{
+  "assessment": "pilot-qwen35-4b-v2/assessment.md",
+  "pilot_status": "pilot_failed",
+  "MUSEUM_V1_MODEL": "qwen3.5:4b",
+  "full_run_started": false,
+  "endpoint": "http://127.0.0.1:11434/api/chat"
+}
